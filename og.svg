@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630" role="img" aria-label="Gray Card social card">
+  <rect width="1200" height="630" fill="#141619"/>
+  <text x="88" y="322" font-family="'Space Grotesk','Helvetica Neue',sans-serif" font-size="140" font-weight="600" letter-spacing="-5" fill="#EDEFF1">Gray Card<tspan fill="#60AAF3">.</tspan></text>
+  <text x="92" y="404" font-family="'Space Grotesk','Helvetica Neue',sans-serif" font-size="40" fill="#B5B7BA">A scene-referred RAW photo editor for film and digital.</text>
+  <g>
+    <rect x="0"    y="600" width="120" height="30" fill="#090B0E"/>
+    <rect x="120"  y="600" width="120" height="30" fill="#141619"/>
+    <rect x="240"  y="600" width="120" height="30" fill="#202225"/>
+    <rect x="360"  y="600" width="120" height="30" fill="#2C2E31"/>
+    <rect x="480"  y="600" width="120" height="30" fill="#383B3E"/>
+    <rect x="600"  y="600" width="120" height="30" fill="#4A4D50"/>
+    <rect x="720"  y="600" width="120" height="30" fill="#5F6266"/>
+    <rect x="840"  y="600" width="120" height="30" fill="#7A7D81"/>
+    <rect x="960"  y="600" width="120" height="30" fill="#9DA1A5"/>
+    <rect x="1080" y="600" width="120" height="30" fill="#C7CBCE"/>
+  </g>
+</svg>

@@ -1,22 +1,22 @@
 # gray-card.github.io
 
-The landing page for **[Gray Card](https://graycard.app)** — a pure-Rust, scene-referred RAW photo
+The landing page for **[Gray Card](https://graycard.app)**, a pure-Rust, scene-referred RAW photo
 editor for film and digital.
 
 This repository is the [gray-card](https://github.com/gray-card) organization's
-**user/organization GitHub Pages site**. It owns the apex domain **`graycard.app`** (via the `CNAME`
-file here) and serves the static landing page at the site root. Sibling project sites — such as
-[hypo](https://graycard.app/hypo/) (`gray-card/hypo`) — inherit this domain automatically and serve
+user/organization GitHub Pages site. It owns the apex domain **`graycard.app`** (via the `CNAME`
+file here) and serves the static landing page at the site root. Sibling project sites, such as
+[hypo](https://graycard.app/hypo/) (`gray-card/hypo`), inherit this domain automatically and serve
 under their own subpath; they carry no `CNAME` of their own.
 
 ## What's here
 
-- `index.html` — the whole page (self-contained; inline CSS, no build step).
-- `fonts/` — self-hosted Space Grotesk and JetBrains Mono variable woff2 (no external font requests).
-- `favicon.svg`, `apple-touch-icon.png`, `og.svg`, `og.png` — the shared graycard/hypo mark and the
+- `index.html`: the whole page (self-contained; inline CSS, no build step).
+- `fonts/`: self-hosted Space Grotesk and JetBrains Mono variable woff2 (no external font requests).
+- `favicon.svg`, `apple-touch-icon.png`, `og.svg`, `og.png`: the shared graycard/hypo mark and the
   social card. The mark's centre dot is the product colour: blue for Gray Card, amber for hypo.
-- `CNAME` — `graycard.app`.
-- `.github/workflows/deploy.yml` — deploys to GitHub Pages on push to `main`.
+- `CNAME`: `graycard.app`.
+- `.github/workflows/deploy.yml`: deploys to GitHub Pages on push to `main`.
 
 ## Local preview
 
@@ -42,4 +42,4 @@ Then set the custom domain to `graycard.app` under **Settings → Pages** and en
 
 ## Licence
 
-Site content © the Gray Card authors. Gray Card is GPL-3.0-or-later.
+Site content © Aaron Steven White. Gray Card is GPL-3.0-or-later.
